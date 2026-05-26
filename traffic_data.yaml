@@ -1,0 +1,15 @@
+names:
+- Car
+- Different-Traffic-Sign
+- Green-Traffic-Light
+- Motorcycle
+- Pedestrian
+- Pedestrian-Crossing
+- Prohibition-Sign
+- Red-Traffic-Light
+- Speed-Limit-Sign
+- Truck
+- Warning-Sign
+nc: 11
+train: /root/.cache/kagglehub/datasets/mikoajkoek/traffic-road-object-detection-polish-12k/versions/4/road_detection/road_detection/train/images
+val: /root/.cache/kagglehub/datasets/mikoajkoek/traffic-road-object-detection-polish-12k/versions/4/road_detection/road_detection/valid/images
